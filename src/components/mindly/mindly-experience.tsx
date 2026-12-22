@@ -637,7 +637,7 @@ function MindlyLanding() {
               <GlassCard className="orbit-card orbit-card-moon"><span className="moon-picture"><Moon size={21} strokeWidth={1.2} /><i /></span></GlassCard>
             </div>
             <div className="hero-portrait" aria-hidden="true">
-              <Image src="/mindly/portrait.jpg" alt="" width={920} height={1150} priority sizes="(max-width: 700px) 70vw, 470px" />
+              <Image src="/mindly/portrait.png" alt="" width={1536} height={1024} priority sizes="(max-width: 700px) 70vw, 470px" />
             </div>
             <div className="hero-orbit-ring orbit-front-layer" aria-hidden="true">
               <GlassCard className="orbit-card orbit-card-ideas"><span className="orbit-icon icon-lilac"><Lightbulb size={15} /></span><span><b>Ideas</b><small>Capture everything</small></span><span className="idea-count">12</span></GlassCard>
